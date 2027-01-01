@@ -36,7 +36,7 @@ But here is something that popped up in my mind when browsing online:
 
 > If we skip the "struggling to understand" part of learning and address it by using LLMs, will we harm our learning process?
 
-Maybe I'm being too sensitive and overthinking this matter as well. *We have to get the new information from somewhere somehow*. This again, leads to understanding the importance of a *rulebook* of some sort to follow to make sure that the learning process is not damaged. Of course, this requires proper understanding of how we learn.
+Maybe I'm being too sensitive and overthinking this matter as well. _We have to get the new information from somewhere somehow_. This again, leads to understanding the importance of a _rulebook_ of some sort to follow to make sure that the learning process is not damaged. Of course, this requires proper understanding of how we learn.
 
 ### AI's opinion
 

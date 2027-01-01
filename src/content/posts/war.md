@@ -73,6 +73,6 @@ be labelled as a spy.
 
 With the news coming out, some say that the internet will be never coming back to Iranians like
 before. Some websites are being "whitelisted" and the internet seems to be entering a class system
-where not everybody can access the internet before. 
+where not everybody can access the internet before.
 
 > You never truly appreciate a thing until it's gone.

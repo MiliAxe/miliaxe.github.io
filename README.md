@@ -3,6 +3,7 @@
 Personal blog of [Milad Zarei](https://miladzm.ir) (Mili), featuring thoughts, write-ups, and guides on low-level programming, GNU/Linux, networking, and software engineering.
 
 The blog is live and accessible at:
+
 - **Primary Domain:** [https://miladzm.ir](https://miladzm.ir)
 - **GitHub Pages:** [https://miliaxe.github.io](https://miliaxe.github.io)
 

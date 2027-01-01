@@ -78,4 +78,3 @@ soul on a specific topic. Plus, I think this is way better than sharing content 
 - **GitHub:** [MiliAxe](https://github.com/MiliAxe)
 - **LinkedIn:** [Milad Zarei](https://www.linkedin.com/in/milad-zarei-maleki)
 - **Email:** [miliaxe0@gmail.com](mailto:miliaxe0@gmail.com)
-

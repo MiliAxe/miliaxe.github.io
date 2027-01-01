@@ -54,4 +54,4 @@ even after the course is over.
 The existense of an ultimate "20" score that you can't really
 achieve unless you have perfected the course inherently promotes
 having a perfectionist mindset. This is unlike the letter grading
-system where **a range of high scores is considered A+**. 
+system where **a range of high scores is considered A+**.
