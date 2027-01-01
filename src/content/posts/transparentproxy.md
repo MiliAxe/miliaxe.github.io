@@ -13,7 +13,7 @@ When you have a constrained internet connection where the internet connection is
 want to consider running a transparent proxy (TProxy for short) in your home network. By using this method, any
 device that connects to your home network automatically is routed through the proxy you desire, which means they
 don't have to go through the hassle of managing VPNs and Proxies on their devices. This leads to less battery usage
-on the mobile devices, and a way *freer* experience.
+on the mobile devices, and a way _freer_ experience.
 
 ## How is this different from my previous method?
 
@@ -24,7 +24,6 @@ included running an OpenWRT VM solely for routing traffic through a proxy.
 This approach was nasty. It used a lot of resources, it sometimes didn't function well, and you had to sometimes
 play around with the Passwall package, which is not well documented at all.
 
-
 ## Sing-box
 
 [Sing-box](https://github.com/sagernet/sing-box) is a well-known platform for running different kinds of proxies.
@@ -34,7 +33,6 @@ and how that data goes out (outbounds) via specified rules. Extensive documentat
 Another alternative, which is a also probably way more mature is [xray-core](https://github.com/xtls/xray-core). The provided documentation
 is also way more complete, but I'm just going to explain this for sing-box since I'm more used to it. The gist
 of the method should be the same though, and you can most likely apply the same idea for xray as well.
-
 
 > [!Note]
 > After writing this, I have noticed that this method, which is done with sing-box is actually way more hassle-free
@@ -50,14 +48,14 @@ Back then, this whole dilemma of routing data through a port was done by configu
 have much idea of what was happening behind the scenes.
 
 Overtime cores like sing-box and xray became more mature, and they have added a way of receiving data through virtual
-network interfaces. Now, all you have to do is to route your data through route tables to these interfaces and then 
+network interfaces. Now, all you have to do is to route your data through route tables to these interfaces and then
 the cores would handle the rest without headache.
 
-## The setup 
+## The setup
 
 One of my main goals for this setup was to make sure that it was isolated from my home server. I did not want this to
 affect my home server by any means. So, an idea was to containerize it and thankfully, docker gave me the ability to run
-a docker container with an IP address of its own which my devices could send their data to. 
+a docker container with an IP address of its own which my devices could send their data to.
 
 Here is the `docker-compose.yml` file that I have written for my setup:
 
@@ -88,7 +86,6 @@ services:
       - ./config.json:/etc/sing-box/config.json
     restart: unless-stopped
 ```
-
 
 Make sure to change the values of the variables I have set as above. If everything goes according to the plan,
 you will just have to point your local network's device gateways to the `ipv4_address` that you set for your container.
@@ -124,12 +121,13 @@ You can tag and name it however you like but just adding this to the `inboudns` 
 
 Here is why
 sing-box is way more hassle-free compared to xray:
+
 > Sing-box handles the routing table itself by using the `strict_route`, `auto_route`, `auto_redirect` flags. So you don't
 > have to tinker with the iptables or nftables
 
 Or maybe... not? This just worked for me magically right out of the box. I did not need to really play around with it that much.
 
-## Using it on devices 
+## Using it on devices
 
 Now after running the docker container and hopefully without errors, you should be able to set any of your network
 device's gateway to the IP of this docker container, and the docker container should handle any traffic going into it no problem.
